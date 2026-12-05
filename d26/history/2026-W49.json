@@ -1,0 +1,27 @@
+{
+  "project": "d26",
+  "period": "2026-W49",
+  "approved_at": "2026-12-05T14:20:21.559518+07:00",
+  "items": [
+    {
+      "type": "feature",
+      "text": "Ải thám hiểm: quái ra theo vòng, mở ải theo cấp, đòn boss đẹp hơn"
+    },
+    {
+      "type": "feature",
+      "text": "Trận đấu: bản đồ nét hơn, hiệu ứng đạn mới, sửa Súng 3 tia"
+    },
+    {
+      "type": "feature",
+      "text": "Sự kiện: thêm 7 sự kiện mới, rương ra nhiều món, sửa điểm danh"
+    },
+    {
+      "type": "feature",
+      "text": "Guild & Đấu Rank: đấu Guild 1 người, Boss Guild mới, xếp hạng Rank"
+    },
+    {
+      "type": "feature",
+      "text": "Giao diện: Shop chọn số lượng, chat có màu kênh, thêm nhiều tiếng Anh"
+    }
+  ]
+}
