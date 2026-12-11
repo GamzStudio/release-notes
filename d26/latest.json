@@ -1,27 +1,35 @@
 {
   "project": "d26",
-  "period": "2026-W49",
-  "approved_at": "2026-12-05T14:20:21.559518+07:00",
+  "period": "2026-W50",
+  "approved_at": "2026-12-11T16:13:30.684735+07:00",
   "items": [
     {
       "type": "feature",
-      "text": "Ải thám hiểm: quái ra theo vòng, mở ải theo cấp, đòn boss đẹp hơn"
+      "text": "Có gì mới (bản nháp)"
     },
     {
       "type": "feature",
-      "text": "Trận đấu: bản đồ nét hơn, hiệu ứng đạn mới, sửa Súng 3 tia"
+      "text": "Sự kiện:  mua buff Boss Thế Giới, sửa lỗi quà sự kiện"
     },
     {
       "type": "feature",
-      "text": "Sự kiện: thêm 7 sự kiện mới, rương ra nhiều món, sửa điểm danh"
+      "text": "Thám hiểm: luật lật thẻ mới, sửa rương sau trận và Boss Cua"
     },
     {
       "type": "feature",
-      "text": "Guild & Đấu Rank: đấu Guild 1 người, Boss Guild mới, xếp hạng Rank"
+      "text": "Trận đấu: vào trận nhanh hơn, hiệu ứng và âm thanh mới, thêm thành tựu"
     },
     {
       "type": "feature",
-      "text": "Giao diện: Shop chọn số lượng, chat có màu kênh, thêm nhiều tiếng Anh"
+      "text": "Túi đồ và Cửa hàng: nút sắp xếp túi, Đấu giá mới, sửa Thẻ Đổi Tên"
+    },
+    {
+      "type": "feature",
+      "text": "Chat: thêm kênh Loa, VN/EN, màn Mã quà,"
+    },
+    {
+      "type": "feature",
+      "text": "Giao diện mới, tối ưu UI UX"
     }
   ]
 }
